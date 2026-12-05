@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
+demucs>=4.1
+librosa>=0.10
+soundfile>=0.12
+soxr
+numpy
+scipy
+mido
+pretty_midi
+mir_eval
+resampy
+onnxruntime
+PySide6
+sounddevice
+tinysoundfont
+pyinstaller
+# basic-pitch is installed without its TensorFlow dependency (ONNX runtime is used instead):
+#   pip install --no-deps basic-pitch

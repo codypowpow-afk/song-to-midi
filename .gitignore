@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+build/pyi/
+dist/
+*.part
+# large binary assets: fetched by tools/download_assets.py, bundled into the release exe
+models/*.th
+soundfonts/*.sf2
