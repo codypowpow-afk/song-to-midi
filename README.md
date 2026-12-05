@@ -6,7 +6,7 @@ Everything runs locally and offline. The Windows release is a single `SongToMIDI
 
 ## Download
 
-Grab `SongToMIDI.exe` from the [Releases](../../releases) page and run it. You don't need to install anything. On first launch it unpacks itself for a few seconds while the splash screen shows.
+Grab `SongToMIDI.exe` from the [Releases](../../releases) page and run it. You don't need to install anything. It's a large self-contained file (PyTorch and the models are inside), so it unpacks itself each time it starts. Give it a little time before the window appears.
 
 ## How to use
 

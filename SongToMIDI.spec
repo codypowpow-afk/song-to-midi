@@ -23,7 +23,7 @@ datas += collect_data_files("pretty_midi")
 hiddenimports = (collect_submodules("demucs") + collect_submodules("basic_pitch")
                  + ["sounddevice", "_sounddevice_data", "tinysoundfont", "soxr", "mido.backends.rtmidi"])
 
-excludes = ["tensorflow", "tflite_runtime", "coremltools", "matplotlib", "IPython", "jupyter",
+excludes = ["tkinter", "tensorflow", "tflite_runtime", "coremltools", "matplotlib", "IPython", "jupyter",
             "PySide6.QtWebEngineCore", "PySide6.QtWebEngineWidgets", "PySide6.QtWebEngineQuick",
             "PySide6.Qt3DCore", "PySide6.QtQuick", "PySide6.QtQml", "PySide6.QtPdf", "PySide6.QtCharts",
             "PySide6.QtDataVisualization", "PySide6.QtMultimedia", "PySide6.QtBluetooth",
@@ -32,9 +32,6 @@ excludes = ["tensorflow", "tflite_runtime", "coremltools", "matplotlib", "IPytho
 a = Analysis(["main.py"], pathex=["."], binaries=[], datas=datas, hiddenimports=hiddenimports,
              hookspath=[], runtime_hooks=[], excludes=excludes, noarchive=False)
 pyz = PYZ(a.pure)
-splash = Splash("build/splash.png", binaries=a.binaries, datas=a.datas,
-                text_pos=(192, 238), text_size=9, text_color="#8a98b5", minify_script=True,
-                always_on_top=False)
-exe = EXE(pyz, a.scripts, a.binaries, a.datas, splash, splash.binaries, [],
+exe = EXE(pyz, a.scripts, a.binaries, a.datas, [],
           name="SongToMIDI", icon="build/icon.ico", console=False, upx=False,
           disable_windowed_traceback=False, runtime_tmpdir=None)
